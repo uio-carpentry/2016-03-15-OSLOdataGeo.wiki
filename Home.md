@@ -8,19 +8,22 @@ Etherpad: http://pad.software-carpentry.org/2016-03-15-OSLOdataGeo
 
 1. [General Information](#general) <br>
    1.1 [Storyline](#storyline) <br>
-   1.1 [Curriculum](#curriculum) <br>
-   1.2 [Logistics](#logistics) <br>
+   1.2 [Curriculum](#curriculum) <br>
+   1.3 [Logistics](#logistics) <br>
 2. [Before the workshop](#before) <br>
     2.1 [Setup Instructions](#setup) <br>
     2.2 [Workshop Survey](#surveys) <br>
 3. [Workshop materials](#materials)
 
 ## <a name="general"></a>General Information 
-Data Carpentry's aim is to teach researchers basic concepts, skills, and tools for working with data so that they can get more done in less time, and with less pain.
+[Data Carpentry](http://http://www.datacarpentry.org/ "Data Carpentry")'s aim is to teach researchers basic concepts, skills, and tools for working with data so that they can get more done in less time, and with less pain. 
+With the emergence of new technologies generating large datasets in	all	domains of research, data analysis is no longer	the	domain of specialists and is instead widely done	by all researchers.	The	goal of Data Carpentry is to provide researchers	training on	the	fundamentals and	best	practices	in	data	analysis	and	management.
 
 The concepts, skills, and tools we teach are domain-independent, but example problem cases and datasets will be taken from Geoscience research and related to spatio-temporal data analysis.
 
-Data Carpentry's teaching is hands-on, so participants are required to bring their own laptops. (We will provide instructions on setting up the required software several days in advance). 
+<b>Data Carpentry's teaching is hands-on, so participants are required to bring their own laptops. </b>
+
+We will provide instructions on setting up the required software several days in advance. 
 
 
 ### <a name="storyline"></a>Storyline
