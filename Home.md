@@ -43,9 +43,9 @@ Jessica would like to create the following outputs to better understand her proj
 
 - Plots of temperature, precipitation, PAR and daylength over the 2 year time period (metrics which related to the greening and browning of plants) compared to NDVI (greenness).
 - Basemaps of her site showing
-- The location of the tower that measured the above variables and imagery showing what the site look like. 
-- Tree height
-- Topography
+	- The location of the tower that measured the above variables and imagery showing what the site look like. 
+	- Tree height
+	- Topography
 - A time series animation of NDVI for both sites that she can post on her blog.
 
 ### <a name="curriculum"></a>Curriculum
@@ -53,7 +53,7 @@ Jessica would like to create the following outputs to better understand her proj
 Our curriculum includes:
 
 - Day 1 morning: [The shell: command line for data exploration](https://github.com/arnsteio/short-shell-novice) 
-- Day 1 afternoon: [Geospatial Data](https://github.com/annefou/NEON-R-Spatial-Data-Intro/blob/gh-pages/00-data-intro.Rmd) and [Project organization and Metadata](https://github.com/annefou/NEON-R-Spatial-Data-Intro/blob/gh-pages/02-project-organization.Rmd)
+- Day 1 afternoon: [Geospatial Data](http://annefou.github.com/NEON-R-Spatial-Data-Intro/00-data-intro.html) and [Project organization and Metadata](https://github.com/annefou/NEON-R-Spatial-Data-Intro/blob/gh-pages/02-project-organization.Rmd)
 - Day 2 morning: [Raster Data](https://github.com/annefou/NEON-R-Spatial-Raster/), [Vector Data](https://github.com/annefou/NEON-R-Spatial-Vector) with R and [Tabular time Series with R](https://github.com/annefou/NEON-R-Spatial-Data-Intro/blob/gh-pages/TimeSeries_2015-10-15-spatio-temporal-data-workshop.Rmd)
 - Day 2 afternoon: [Data Analysis and Visualization with R](https://github.com/annefou/NEON-R-Make-Pretty-Maps-Plots)
 
