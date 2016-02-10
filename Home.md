@@ -1,5 +1,5 @@
 ## Spatio-temporal Data Carpentry workshop
-### University of Olso, Norway
+### University of Oslo, Norway
 **March 15-16, 2016**
 <br>**Location:** Kristine Bonnevies Hus, room 2621, Blindernveien 31, 0851 Oslo, Norway
 <br>**Time:** 9:00am - 17:00pm
