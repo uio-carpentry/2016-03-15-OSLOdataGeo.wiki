@@ -52,10 +52,10 @@ Jessica would like to create the following outputs to better understand her proj
 
 Our curriculum includes:
 
-- Day 1 morning: [The shell: command line for data exploration](https://github.com/arnsteio/short-shell-novice) 
-- Day 1 afternoon: [Geospatial Data](http://annefou.github.com/NEON-R-Spatial-Data-Intro/00-data-intro.html) and [Project organization and Metadata](https://github.com/annefou/NEON-R-Spatial-Data-Intro/blob/gh-pages/02-project-organization.Rmd)
-- Day 2 morning: [Raster Data](https://github.com/annefou/NEON-R-Spatial-Raster/), [Vector Data](https://github.com/annefou/NEON-R-Spatial-Vector) with R and [Tabular time Series with R](https://github.com/annefou/NEON-R-Spatial-Data-Intro/blob/gh-pages/TimeSeries_2015-10-15-spatio-temporal-data-workshop.Rmd)
-- Day 2 afternoon: [Data Analysis and Visualization with R](https://github.com/annefou/NEON-R-Make-Pretty-Maps-Plots)
+- Day 1 morning: [The shell: command line for data exploration](http://arnsteio.github.io/short-shell-novice/) and [Spatial Data Formats](http://neon-workwithdata.github.io/NEON-R-Spatio-Temporal-Data-and-Management-Intro/R/spatial-data-formats)  and [Coordinate reference systems](http://neon-workwithdata.github.io/NEON-R-Spatio-Temporal-Data-and-Management-Intro/R/intro-to-coordinate-reference-systems)
+- Day 1 afternoon: [Vector Data in R](http://neondataskills.org/tutorial-series/vector-data-series/) 
+- Day 2 morning: [Raster Data](http://neondataskills.org/tutorial-series/raster-data-series/) and Metadata / Data Management
+- Day 2 afternoon: [Raster Time Series Data in R](http://neondataskills.org/tutorial-series/raster-time-series/)
 
 ## <a name="logistics"></a>Logistics
 
@@ -69,7 +69,7 @@ To participate in this Data Carpentry workshop, you will need working copies of 
 
 Instructors and helpers will be available starting at **8:30am** on the first day to help with any installation issues. Please bring your own laptop and power cord, and plan to come early if you do not have all the required software installed. 
 
-[Setup Instructions](http://annefou.github.io/2016-03-15-OSLOdataGeo/install.html)
+[Setup Instructions](http://neondataskills.org/workshop-event/NEON-Data-Carpentry-Spatio-Temporal-Oslo-03-15)
 
 ### <a name="surveys"></a>Workshop surveys
 
@@ -88,4 +88,4 @@ TO BE UPDATED i.e. add a link to the post-workshop survey.
 
 Workshop materials will continue to be updated, and lessons used in the class will be available here.
 
-TO Be UPDATED. Give the list of materials and web links.
+TO be UPDATED. Give the list of materials and web links.
